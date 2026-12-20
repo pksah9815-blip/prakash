@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # The Sea Journal — Prakash Kumar Sah
 
 A complete, static Astro cruise and travel journal configured for **https://prakashkumarsah.com.np**. No backend, subscription, database, analytics, or external runtime API is required.
@@ -174,3 +175,4 @@ Useful official documentation:
 - https://docs.astro.build/en/guides/deploy/cloudflare/
 - https://developers.cloudflare.com/pages/configuration/build-configuration/
 - https://pagefind.app/
+=======
